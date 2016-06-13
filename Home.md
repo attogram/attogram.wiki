@@ -1,12 +1,28 @@
-Open Translation Engine (OTE)
+Attogram Framework
+==================
+[//]: # ( Attogram Framework - README.md (markdown) - v0.0.8 )
 
-The OTE is a translation dictionary manager for the web.
+* The Attogram Framework provides developers a PHP skeleton starter site with
+content modules, file-based URL routing, IP-protected backend, user system,
+integrated SQLite database with web admin, Markdown parser, jQuery and Bootstrap.
 
-The OTE is open source. OTE source code is dual licensed under the MIT License or the GNU General Public License, at your choosing.
+* The Attogram Framework is Dual Licensed under the MIT License (MIT)
+_or_ the GNU General Public License version 3 or higher (GPL-3.0+), at your choosing.
 
-The OTE is open content. OTE translations are licened under the Creative Commons Attribution-Share Alike license, or similar.
+* [Read more about how to install, setup and extend Attogram](modules/attogram/actions/about.md).
 
-The OTE is under development. This is version 1.0.0-dev, built with the Attogram Framework
+More Info
+=========
 
-* OTE @ GitHub https://github.com/attogram/ote
-* Get open content dictionary files: https://github.com/attogram/DAMS
+* Attogram @ GitHub: https://github.com/attogram/attogram
+* [Download latest Attogram as a zip file](https://github.com/attogram/attogram/archive/master.zip)
+
+* Attogram @ Packagist: https://packagist.org/packages/attogram/attogram-framework
+
+* Demo: http://getitdaily.com/attogram/
+
+Notes
+=====
+* Need the `vendor` directory and can't run composer?  Download and install the [Attogram vendor package as a zip file](https://github.com/attogram/attogram-vendor/archive/master.zip).
+
+* Or get the Attogram vendor package @ GitHub: https://github.com/attogram/attogram-vendor
